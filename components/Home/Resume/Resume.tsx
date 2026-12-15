@@ -51,7 +51,7 @@ const Resume = () => {
                     shape my interest in software development." />
                         <ResumeCart Icon={AiFillExclamationCircle}
                             role="Secondary(10)"
-                            date="Jun 2017 - Aprl 2018"
+                            date="Jun 2018 - Aprl 2019"
                             school="Chhattisgarh Board of Secondary Education (CGBSE)."
                             discription="Completed Class 10 with strong fundamentals in mathematics, science, and logical reasoning."
                         />
