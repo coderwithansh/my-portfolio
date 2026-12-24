@@ -23,12 +23,19 @@ const ecommerceImage = [
     "/images/",
     "/images/",
 ];
+const tsmsImage = [
+    "/images/tsms1.png",
+    "/images/tsms2.png",
+    "/images/tsms3.png",
+    "/images/tsms4.png",
+];
 
 const Project = () => {
     const [bloodIndex, setBloodIndex] = useState(0);
     const [authIndex, setAuthIndex] = useState(0);
     const [doctorIndex, setDoctorIndex] = useState(0);
     const [ecomIndex, setEcomIndex] = useState(0);
+    const [tsmsIndex, setTsmsIndex] = useState(0);
 
     useEffect(() => {
         const interval = setInterval(() => {
@@ -36,6 +43,7 @@ const Project = () => {
             setAuthIndex((prev) => (prev + 1) % authImage.length);
             setDoctorIndex((prev) => (prev + 1) % doctorconsultationImage.length);
             setEcomIndex((prev) => (prev + 1) % ecommerceImage.length);
+            setTsmsIndex((prev) => (prev + 1) % tsmsImage.length);
         }, 2500);
 
         return () => clearInterval(interval);
@@ -132,6 +140,30 @@ const Project = () => {
                     </Link>
                 </div>
                 {/* five project add */}
+                <div data-aos="fade-up" data-anchor-placement="top-center" data-aos-delay="300">
+                    <Link
+                        href="https://cloth-making-managemenet-system.pages.dev/"
+                        target="_blank"
+                        rel="noopener noreferrer"
+                        className="group block"
+                    >
+                        <div className="relative h-[300px] w-full overflow-hidden rounded-lg">
+                            <Image
+                                src={tsmsImage[tsmsIndex]}
+                                alt="Tailor Shop Management System Preview"
+                                fill
+                                className="rounded-lg object-cover transition-transform duration-300 group-hover:scale-105"
+                            />
+                        </div>
+                        <h3 className="mt-4 text-xl sm:text-2xl font-semibold text-white">
+                            Tailor Shop Management System (TSMS)
+                        </h3>
+                        <p className="pt-2 font-medium text-white/80">
+                            Full-Stack Web App • UI/UX • Custom Measurements & Tracking
+                        </p>
+                    </Link>
+                </div>
+                {/* six project add */}
                 <div
                     data-aos="fade-up"
                     data-achor-placement="top-center"
